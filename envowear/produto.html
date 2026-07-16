@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Define a codificação da página -->
+    <meta charset="UTF-8">
+
+    <!-- Deixa a página responsiva em celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome da aba do navegador -->
+    <title>EMVO WEAR | Produto</title>
+
+    <!-- Conecta o CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <!-- Cabeçalho simples da página -->
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                EMVO WEAR
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Área principal do produto -->
+    <div class="product-gallery">
+
+    <div class="main-image">
+
+        <img 
+        id="main-product-image"
+        src="assets/images/camiseta1.jpg"
+        alt="Camiseta EMVO WEAR">
+
+    </div>
+
+
+    <div class="thumbnails">
+
+        <img 
+        src="assets/images/camiseta1.jpg"
+        onclick="changeImage(this.src)">
+
+
+        <img 
+        src="assets/images/camiseta2.jpg"
+        onclick="changeImage(this.src)">
+
+
+        <img 
+        src="assets/images/camiseta3.jpg"
+        onclick="changeImage(this.src)">
+
+    </div>
+
+</div>
+
+
+        <!-- Informações do produto -->
+        <div class="product-info">
+
+            <h1>
+                Oversized Essential
+            </h1>
+
+
+            <p class="price">
+                R$ 149,90
+            </p>
+
+
+            <p>
+                Camiseta premium EMVO WEAR com design minimalista,
+                tecido confortável e acabamento sofisticado.
+            </p>
+
+
+            <!-- Escolha de tamanho -->
+            <div class="sizes">
+
+                <button>P</button>
+                <button>M</button>
+                <button>G</button>
+                <button>GG</button>
+
+            </div>
+
+            <div class="colors">
+
+    <h3>Cor</h3>
+
+    <div class="color-options">
+
+        <span class="color black active"></span>
+
+        <span class="color white"></span>
+
+        <span class="color beige"></span>
+
+        <span class="color gray"></span>
+
+    </div>
+
+</div>
+
+
+            <button class="btn-primary">
+                Adicionar ao Carrinho
+            </button>
+
+            <section class="reviews">
+
+    <h2>Avaliações</h2>
+
+    <div class="rating">
+        ★★★★★ <span>4.9 (128 avaliações)</span>
+    </div>
+
+    <div class="review">
+
+        <h4>Lucas A.</h4>
+
+        <p>★★★★★</p>
+
+        <p>
+            Excelente qualidade. O tecido é pesado e o caimento é perfeito.
+        </p>
+
+    </div>
+
+    <div class="review">
+
+        <h4>Mariana S.</h4>
+
+        <p>★★★★★</p>
+
+        <p>
+            Super confortável. Comprarei outras cores.
+        </p>
+
+    </div>
+
+    <div class="review">
+
+        <h4>Gabriel R.</h4>
+
+        <p>★★★★☆</p>
+
+        <p>
+            Muito bonita. A entrega foi rápida e o acabamento é impecável.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="size-guide">
+
+    <h2>Guia de Tamanhos</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Tamanho</th>
+                <th>Largura</th>
+                <th>Comprimento</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>P</td>
+                <td>54 cm</td>
+                <td>72 cm</td>
+
+            </tr>
+
+            <tr>
+
+                <td>M</td>
+                <td>57 cm</td>
+                <td>74 cm</td>
+
+            </tr>
+
+            <tr>
+
+                <td>G</td>
+                <td>60 cm</td>
+                <td>76 cm</td>
+
+            </tr>
+
+            <tr>
+
+                <td>GG</td>
+                <td>63 cm</td>
+                <td>78 cm</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+        </div>
+
+
+    </main>
+
+
+
+    <script src="js/app.js"></script>
+
+
+</body>
+
+</html>
